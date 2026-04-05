@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* FULL RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+/* BODY STYLING */
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+
+  /* BACKGROUND IMAGE */
+  background-image: url("https://in.images.search.yahoo.com/images/view;_ylt=AwrKAnzTENJpoMgKPPq9HAx.;_ylu=c2VjA3NyBHNsawNpbWcEb2lkAzVhZWYxNTg4MWYwYmI2MTY1MDNhODVmM2EyMzZjYzQzBGdwb3MDMzEEaXQDYmluZw--?back=https%3A%2F%2Fin.images.search.yahoo.com%2Fsearch%2Fimages%3Fp%3Dbasic%2Bfinance%2Bgraphs%2Band%2Bpiecharts%2Bbackground%2Bi%252Cages%26type%3DE210IN826G0%26fr%3Dmcafee%26fr2%3Dpiv-web%26tab%3Dorganic%26ri%3D31&w=1200&h=673&imgurl=png.pngtree.com%2Fbackground%2F20230522%2Foriginal%2Fpngtree-colorful-pie-chart-is-displayed-on-top-of-black-background-picture-image_2688147.jpg&rurl=https%3A%2F%2Fpngtree.com%2Ffreebackground%2Fcolorful-pie-chart-is-displayed-on-top-of-black-background_2688147.html&size=537KB&p=basic+finance+graphs+and+piecharts+background+i%2Cages&oid=5aef15881f0bb616503a85f3a236cc43&fr2=piv-web&fr=mcafee&tt=Colorful+Pie+Chart+Is+Displayed+On+Top+Of+Black+Background%2C+3d+Office+...&b=0&ni=21&no=31&ts=&tab=organic&sigr=yPfQhb_MJcQE&sigb=faPIygrvPq3C&sigi=VR_j5MhI.LWo&sigt=46d10lnk50C4&.crumb=Xny7uoE3XEb&fr=mcafee&fr2=piv-web&type=E210IN826G0");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  /* FALLBACK COLOR */
+  background-color: #e5e7eb;
+
+  -webkit-font-smoothing: antialiased;
+}
